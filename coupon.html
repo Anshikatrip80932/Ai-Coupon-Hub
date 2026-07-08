@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Coupons</title>
+    <link rel="stylesheet" href="coupon.css">
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo">Coupon<span>Hub</span></div>
+
+    <div>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="upload.html">Upload</a>
+        <a href="admin.html">Admin</a>
+        <a href="earnings.html">Earnings</a>
+        <a href="profile.html">Profile</a>
+        <a href="index.html">Home</a>
+    </div>
+</div>
+
+<section class="section">
+
+    <h2>Available Coupons</h2>
+
+    <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="Search coupon by brand, code or offer..."
+        onkeyup="applyFilters()"
+        class="search-coupon"
+    >
+
+    <select 
+        id="categoryFilter" 
+        onchange="applyFilters()" 
+        class="search-coupon"
+    >
+        <option value="All">All Categories</option>
+        <option value="Fashion">Fashion</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Food">Food</option>
+        <option value="Beauty">Beauty</option>
+        <option value="Travel">Travel</option>
+    </select>
+
+    <div id="aiSuggestion" class="coupon-card" style="margin-top:20px;"></div>
+
+    <h2 style="margin-top:30px;">All Coupons</h2>
+
+    <div id="couponList" class="coupon-grid"></div>
+
+</section>
+
+<script src="coupon.js"></script>
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | CouponHub</title>
+    <link rel="stylesheet" href="coupon.css">
+</head>
+<body>
+
+<div class="form-page">
+    <div class="form-box">
+
+        <h2>Login Account</h2>
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Email Address"
+        >
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Password"
+        >
+
+        <label style="display:block; margin:10px 0;">
+            <input
+                type="checkbox"
+                onclick="togglePassword('password')"
+            >
+            Show Password
+        </label>
+
+        <button
+            class="btn"
+            onclick="login()"
+        >
+            Login
+        </button>
+
+        <p class="login-text">
+            Don't have an account?
+
+            <a
+                href="register.html"
+                class="login-link"
+            >
+                Register
+            </a>
+        </p>
+
+    </div>
+</div>
+
+<script src="coupon.js"></script>
+
+</body>
+</html>

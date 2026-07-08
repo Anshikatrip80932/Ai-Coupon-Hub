@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | CouponHub</title>
+    <link rel="stylesheet" href="coupon.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <div class="sidebar">
+        <h2 class="logo">Coupon<span>Hub</span></h2>
+
+        <a href="dashboard.html">📊 Dashboard</a>
+        <a href="coupon.html">🎟 Browse Coupons</a>
+        <a href="upload.html">📤 Upload Coupon</a>
+        <a href="profile.html">👤 Profile</a>
+        <a href="admin.html">🛠 Admin Panel</a>
+        <a href="earings.html">💰 Earnings</a>
+        <a href="index.html" onclick="logout()">🚪 Logout</a>
+    </div>
+
+    <div class="dashboard-content">
+        <h1>User Profile</h1>
+
+        <div class="form-box">
+
+            <p><b>Name:</b> <span id="profileName">Not Available</span></p>
+            <p><b>Email:</b> <span id="profileEmail">Not Available</span></p>
+
+            <br>
+
+            <h3>Edit Profile</h3>
+
+            <input type="text" id="newName" placeholder="Enter new name">
+            <input type="email" id="newEmail" placeholder="Enter new email">
+
+            <button class="btn" onclick="updateProfile()">
+                Update Profile
+            </button>
+
+            <br><br>
+
+            <h3>Change Password</h3>
+
+            <input type="password" id="oldPassword" placeholder="Old password">
+            <input type="password" id="newPassword" placeholder="New password">
+            
+
+            <button class="btn" onclick="changePassword()">
+                Change Password
+            </button>
+
+            <br><br>
+
+            <button class="btn" onclick="logout()">
+                Logout
+            </button>
+
+        </div>
+    </div>
+
+</div>
+
+<script src="coupon.js"></script>
+
+</body>
+</html>

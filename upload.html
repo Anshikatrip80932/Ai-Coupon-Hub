@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Coupon</title>
+    <link rel="stylesheet" href="coupon.css">
+</head>
+<body>
+
+<div class="form-page">
+    <div class="form-box">
+
+        <h2>Upload Coupon</h2>
+
+        <input type="text" id="brand" placeholder="Brand Name">
+
+        <input type="text" id="title" placeholder="Offer Title">
+
+        <input type="text" id="code" placeholder="Coupon Code">
+
+        <select id="category" class="dark-select">
+            <option value="">Select Category</option>
+            <option value="Fashion">Fashion</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Food">Food</option>
+            <option value="Beauty">Beauty</option>
+            <option value="Travel">Travel</option>
+        </select>
+
+        <input type="number" id="value" placeholder="Coupon Value">
+
+        <input type="date" id="expiryDate">
+        <input
+    type="text"
+    id="image"
+    placeholder="Coupon Image URL"
+>
+
+        <button class="btn" onclick="uploadCoupon()">
+            Upload Coupon
+        </button>
+
+        <p class="login-text">
+            <a href="dashboard.html" class="login-link">
+                Back to Dashboard
+            </a>
+        </p>
+
+    </div>
+</div>
+
+<script src="coupon.js"></script>
+
+</body>
+</html>
+
